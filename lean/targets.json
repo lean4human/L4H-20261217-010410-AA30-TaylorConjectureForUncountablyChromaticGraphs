@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010410-AA30-TaylorConjectureForUncountablyChromaticGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0e4269c08918d478af4ad844511ea54d1c28f0e6696fec89d64ccd1ed4a2f10d",
+      "source": {
+        "revision": "597f52607d41fa56420ac5bd9562987f2bd25d68",
+        "path": "README.md",
+        "sha256": "4505da7c371102af0994aa6bfd0a4eb45c9ee17fbd59baee98720178fbccf0e3",
+        "authors": [
+          "Walter Taylor"
+        ],
+        "locator": "Erdős Problems 736, commentary below the main statement, sentence beginning “The more general problem replaces”. Komjáth and Shelah (2005), Section 1, page 29, Taylor conjecture paragraph.",
+        "prior_credit": "Walter Taylor posed the conjecture. Paul Erdős recorded the first uncountable cardinal version in 1981. Péter Komjáth and Saharon Shelah gave the relative-consistency result in Theorem 3 of their 2005 paper. In the model from that theorem, the third uncountable cardinal is excluded. The same paper credits Komjáth with the proof of Theorems 3 and 4."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\kappa$ be any uncountable cardinal and let $G$ be a graph with $\\chi(G)=\\kappa$. For every cardinal $m$, does there exist a graph $G_m$ with $\\chi(G_m)=m$ such that every finite subgraph of $G_m$ occurs in $G$?\n\nKomjáth and Shelah (2005, Theorem 3) prove that a model of ZFC can have such a graph $G$ with $\\chi(G)=\\aleph_1$ for which every graph with the required finite subgraphs has chromatic number at most $\\aleph_2$. In that model $m=\\aleph_3$ is excluded. The theorem gives relative consistency of the negation. A ZFC disproof would prove the negation in ZFC itself.",
+          "title": "Walter Taylor’s conjecture for arbitrary uncountable chromatic numbers",
+          "value": "The formal statement captures the arbitrary uncountable starting cardinal explicitly and records the distinction between exact chromatic cardinal and finite subgraph containment."
+        },
+        "zh": {
+          "statement": "设 $\\kappa$ 是任意不可数基数，设图 $G$ 的色数为 $\\chi(G)=\\kappa$。对每个基数 $m$，是否都存在图 $G_m$，使得 $\\chi(G_m)=m$，且 $G_m$ 的每个有限子图都出现在 $G$ 中？\n\nKomjáth 与 Shelah（2005，定理 3）证明，有 ZFC 模型含有色数为 $\\aleph_1$ 的图 $G$，且每个满足上述有限子图条件的图的色数至多为 $\\aleph_2$。在这个模型中，$m=\\aleph_3$ 无法实现。这给出猜想之否定的相对一致性。ZFC 否证则须在 ZFC 中证明该否定。",
+          "title": "Walter Taylor 关于任意不可数色数图的猜想",
+          "value": "形式化明确量化任意不可数的起始色数，并分别规定目标图的精确色数和有限子图包含条件。"
+        }
+      }
+    }
+  }
 }
